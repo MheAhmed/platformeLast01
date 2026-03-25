@@ -1,0 +1,16 @@
+# .NET artifacts
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docuser
+
+# Vue.js artifacts
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
